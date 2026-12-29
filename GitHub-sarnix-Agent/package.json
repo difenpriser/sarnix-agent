@@ -1,0 +1,6 @@
+{
+  "name": "sarnix", "version": "0.3.0", "private": true, "type": "module", "main":"desktop/main.cjs", "productName":"Sarnix",
+  "description": "Local Persian voice and coding assistant for Windows, powered by Cyno",
+  "scripts": {"start": "node server.mjs", "test": "node --test test/*.test.mjs"},
+  "engines": {"node": ">=22"}
+}
